@@ -9,3 +9,5 @@ The source code and notebooks are copied without modification. The original READ
 The large files `Artifacts/raw_data.csv`, `Artifacts/train_data.csv` and `Notebook_Experiments/Data/Airbnb_Data.csv` are omitted because they exceed GitHub's browser-upload size limit. The project and notebooks may not run as-is without them. See the source repository for the original data and instructions.
 
 No license was visible in the source repository when this copy was prepared.
+
+The source's `.github` workflow and `.gitignore` are not included in this copy.
